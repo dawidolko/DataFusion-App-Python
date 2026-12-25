@@ -5,6 +5,7 @@ What changed for the people who use the project. Versions follow [SemVer](https:
 ## Unreleased
 
 - The link to the Docker notes on the site opens the file on GitHub; it led to a page that is not there.
+- Shared links have a new picture: the page itself above a band with the logo, the name and the address.
 
 ## 1.1 (2026-12-07)
 
