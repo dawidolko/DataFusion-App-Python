@@ -11,6 +11,10 @@
   ],
   "swaps": [
    [
+    "href=\".tools/docker/README.md\"",
+    "href=\"https://github.com/dawidolko/DataFusion-App-Python/blob/main/.tools/docker/README.md\""
+   ],
+   [
     "<img src=\"https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&amp;logoColor=white\" alt=\"Python\" />",
     "<img fetchpriority=\"high\" width=\"109\" height=\"20\" src=\"/assets/site/badge-python-3-10-2b-3776ab-b6856298.svg\" alt=\"Python\" />"
    ],
