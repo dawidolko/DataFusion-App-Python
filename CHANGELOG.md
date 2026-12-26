@@ -2,7 +2,9 @@
 
 What changed for the people who use the project. Versions follow [SemVer](https://semver.org).
 
-## Unreleased
+## 1.2 (2026-12-26)
+
+New pictures for shared links and a working link to the Docker notes.
 
 - The README shows the logo of the project at the top.
 - The link to the Docker notes on the site opens the file on GitHub; it led to a page that is not there.
