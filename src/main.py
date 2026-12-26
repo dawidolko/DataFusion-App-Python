@@ -1,3 +1,5 @@
+# Desktop app that loads a data file and offers its statistics, subtables, scaling, charts and cleaning in tabs.
+
 import FreeSimpleGUI as sg
 import pandas as pd
 import numpy as np
@@ -1013,7 +1015,6 @@ def add_symbolic_column(df):
     return df
 
 
-# Tab 0: Logo & Creators Info
 tab0_layout = [
     [sg.Text("", size=(1, 1))],
     [sg.Column([
@@ -1027,7 +1028,6 @@ tab0_layout = [
     [sg.Text("", size=(1, 1))],
 ]
 
-# Tab 1: Data & Statistics
 tab1_layout = [
     [sg.Column([
         [sg.Frame("Load Data", [
@@ -1073,7 +1073,6 @@ tab1_layout = [
     ], scrollable=True, vertical_scroll_only=False, expand_x=True, expand_y=True, size=(1180, 750))]
 ]
 
-# Tab 2: Extract Subtable
 tab2_layout = [
     [sg.Frame("Subtable Extraction", [
         [sg.Radio("Remove Rows/Columns", "EXTRACTION_TYPE", default=True, key="-REMOVE_EXTRACT-"),
@@ -1118,7 +1117,6 @@ tab2_layout = [
     ], size=(1120, 245))]
 ]
 
-# Tab 3: Scaling & Visualization
 tab3_layout = [
     [sg.Frame("Data Scaling", [
         [sg.Text("Columns to Scale:"),
@@ -1171,7 +1169,6 @@ tab3_layout = [
     ])]
 ]
 
-# Tab 4: Data Cleaning & Transformation
 tab4_layout = [
     [sg.Frame("Handling Missing Values", [
         [sg.Combo(["remove", "fill_mean", "fill_median", "fill_mode"], default_value="remove",
