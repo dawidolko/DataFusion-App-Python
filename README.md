@@ -2,6 +2,10 @@
   <a href="https://datafusion.dawidolko.pl/"><img src="docs/readme/banner.webp" alt="DataFusion: a histogram and a statistics table from the application" width="100%"></a>
 </p>
 
+<p align="center">
+  <img src="src/assets/logo.svg" width="96" alt="DataFusion logo">
+</p>
+
 # DataFusion-App-Python
 
 > 🚀 **Data Analysis GUI Application** - Load, explore, clean, transform and plot datasets with Python and FreeSimpleGUI, without writing code
